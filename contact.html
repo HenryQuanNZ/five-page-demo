@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; FAQ — Cuba Street Bao</title>
+  <meta name="description" content="Get in touch with Cuba Street Bao — send us a message, find our address, phone and email, and read FAQs about hours, parking, vegan options and private events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">🥟</span>
+          <span>Cuba Street Bao<small>Baoville</small></span>
+        </a>
+        <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li class="nav__cta"><a class="btn btn--primary" href="reservations.html">Book a Table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Contact us</h1>
+        <p>Question about the menu, a private event, or just want to say kia ora? Drop us a line — we usually reply within a day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split" style="align-items:start">
+          <!-- Contact form -->
+          <div class="split__body">
+            <p class="eyebrow">Send a message</p>
+            <h2>We'd love to hear from you</h2>
+
+            <div class="form-wrap" style="margin-top:1.2rem">
+              <form data-validate novalidate>
+                <div class="form-success" role="status">✅ Thanks for your message! We'll get back to you soon. (Demo — nothing is actually sent.)</div>
+
+                <div class="field">
+                  <label for="c-name">Name <span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-name" name="name" type="text" autocomplete="name" required />
+                  <span class="error">Please enter your name.</span>
+                </div>
+
+                <div class="field">
+                  <label for="c-email">Email <span class="req" aria-hidden="true">*</span></label>
+                  <input id="c-email" name="email" type="email" autocomplete="email" required />
+                  <span class="error">Enter a valid email address.</span>
+                </div>
+
+                <div class="field">
+                  <label for="c-subject">Subject</label>
+                  <select id="c-subject" name="subject">
+                    <option value="">General enquiry</option>
+                    <option>Private event / catering</option>
+                    <option>Feedback</option>
+                    <option>Careers</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="c-message">Message <span class="req" aria-hidden="true">*</span></label>
+                  <textarea id="c-message" name="message" required placeholder="How can we help?"></textarea>
+                  <span class="error">Please enter a message.</span>
+                </div>
+
+                <button class="btn btn--primary" type="submit">Send Message</button>
+                <p class="form-note" style="margin-top:.8rem">Fields marked <span class="req">*</span> are required. This is a demo form — no data is stored or sent.</p>
+              </form>
+            </div>
+          </div>
+
+          <!-- Contact details -->
+          <aside class="split__media">
+            <div class="form-wrap">
+              <p class="eyebrow">Visit or call</p>
+              <h3>Details</h3>
+              <ul class="contact-list">
+                <li><span class="ico" aria-hidden="true">📍</span><span><strong>Address</strong><br />88 Steamer Lane, Baoville 0000</span></li>
+                <li><span class="ico" aria-hidden="true">📞</span><span><strong>Phone</strong><br /><a href="tel:+6440000000">+64 4 000 0000</a></span></li>
+                <li><span class="ico" aria-hidden="true">✉️</span><span><strong>Email</strong><br /><a href="mailto:kia.ora@cubastreetbao.demo">kia.ora@cubastreetbao.demo</a></span></li>
+                <li><span class="ico" aria-hidden="true">🕑</span><span><strong>Hours</strong><br />Open 7 days · 11:00am – 10:00pm</span></li>
+              </ul>
+              <div class="socials">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="TikTok">🎵</a>
+              </div>
+            </div>
+
+            <div style="margin-top:1.5rem">
+              <div class="map-ph" role="img" aria-label="Map placeholder showing 88 Steamer Lane, Baoville (fictional)">📍 88 Steamer Lane, Baoville</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tight">
+      <div class="container">
+        <p class="eyebrow center">Good to know</p>
+        <h2 class="center">Frequently asked questions</h2>
+        <div class="faq" style="margin-top:2rem">
+          <details>
+            <summary>What are your opening hours?</summary>
+            <p>We're open every day from 11:00am. The kitchen runs until 9:30pm (later on Fri &amp; Sat). See the full breakdown on our <a href="reservations.html">Reservations</a> page.</p>
+          </details>
+          <details>
+            <summary>Do you have vegan and vegetarian options?</summary>
+            <p>Plenty! Look for the green "Vegan" and "Veg" labels on the <a href="menu.html">menu</a>. Our crispy tofu, mushroom hoisin and mapo eggplant bao are all crowd favourites.</p>
+          </details>
+          <details>
+            <summary>Is there parking nearby?</summary>
+            <p>There's metered street parking on Steamer Lane and the Baoville Central car park is a 3-minute walk. We're also right on major bus routes.</p>
+          </details>
+          <details>
+            <summary>Can I book for a large group or private event?</summary>
+            <p>Absolutely. For groups of 8 or more, or to enquire about exclusive hire, use the contact form above (select "Private event / catering") or call us directly.</p>
+          </details>
+          <details>
+            <summary>Do you cater to allergies?</summary>
+            <p>We label nuts, spice and vegan items, and our team is happy to talk through ingredients. Please note our kitchen handles gluten, soy, sesame and nuts, so we can't guarantee zero cross-contact.</p>
+          </details>
+          <details>
+            <summary>Do you do takeaway and delivery?</summary>
+            <p>Yes — order ahead for pick-up by phone, or get delivery via UberEats and DoorDash. Links are on the <a href="reservations.html">Reservations</a> page.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" style="color:#fff">
+            <span class="brand__mark" aria-hidden="true">🥟</span>
+            <span>Cuba Street Bao</span>
+          </a>
+          <p>Handmade bao and Asian bites with a Cuba Street soul. Steamed fresh, served warm.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul class="footer__links">
+            <li>88 Steamer Lane</li>
+            <li>Baoville</li>
+            <li>Open 7 days · 11–10</li>
+            <li><a href="reservations.html">Get directions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer__links">
+            <li><a href="tel:+6440000000">+64 4 000 0000</a></li>
+            <li><a href="mailto:kia.ora@cubastreetbao.demo">kia.ora@cubastreetbao.demo</a></li>
+            <li><a href="contact.html">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Cuba Street Bao. <span class="demo-flag">DEMO SITE</span></span>
+        <span>Made for portfolio &amp; QA testing — not a real business.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
